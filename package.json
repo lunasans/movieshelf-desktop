@@ -1,6 +1,6 @@
 {
   "name": "movieshelf-desktop",
-  "version": "1.2.6",
+  "version": "1.2.7",
   "description": "MovieShelf Desktop – Filmsammlung lokal verwalten & mit deiner Shelf synchronisieren",
   "main": "dist-electron/main.js",
   "author": {
@@ -23,7 +23,7 @@
   "dependencies": {
     "@tanstack/vue-virtual": "^3.13.24",
     "adm-zip": "^0.6.1",
-    "axios": "^1.20.0",
+    "axios": "^1.23.0",
     "better-sqlite3": "^12.9.0",
     "bootstrap-icons": "^1.13.1",
     "electron-updater": "^6.8.9",
@@ -40,13 +40,13 @@
     "@vitejs/plugin-vue": "^6.0.6",
     "autoprefixer": "^10.5.0",
     "concurrently": "^9.2.5",
-    "electron": "^44.10.2",
+    "electron": "^44.13.4",
     "electron-builder": "^26.15.3",
     "electron-playwright-helpers": "^2.1.0",
     "postcss": "^8.5.25",
     "tailwindcss": "^4.3.0",
     "typescript": "^6.0.3",
-    "vite": "^7.3.3",
+    "vite": "^7.3.8",
     "vite-plugin-electron": "^0.29.1",
     "vite-plugin-electron-renderer": "^0.14.7",
     "vitest": "^4.1.11",
@@ -56,9 +56,14 @@
   "overrides": {
     "brace-expansion@^1.0.0": "^1.1.16",
     "brace-expansion@^2.0.0": "^2.1.2",
-    "tar": "^7.5.22",
+    "tar": "^8.2.4",
+    "node-gyp": "^13.2.0",
     "fast-uri": "^3.1.6",
-    "@xmldom/xmldom": "^0.8.15"
+    "@xmldom/xmldom": "^0.8.15",
+    "minimatch@^9.0.0": "^11.0.33",
+    "minimatch@^10.0.0": "^11.0.33",
+    "semver@~7.7.3": "^7.8.6",
+    "cross-spawn": "^7.1.2"
   },
   "build": {
     "appId": "info.movieshelf.desktop",
@@ -67,6 +72,12 @@
     "directories": {
       "output": "release"
     },
+    "files": [
+      "dist/**/*",
+      "dist-electron/**/*",
+      "public/**/*",
+      "package.json"
+    ],
     "win": {
       "target": [
         "nsis"
