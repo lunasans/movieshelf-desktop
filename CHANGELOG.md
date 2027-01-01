@@ -1,3 +1,21 @@
+## [1.2.7] - 2027-01-01
+
+Sicherheitsrelease. Keine Funktionsänderungen.
+
+### Sicherheit
+
+- **Electron 44.13.4.** Der aktuelle Stand der Reihe 44.
+- **`axios` 1.23.0.** Unter bestimmten Umständen konnte eine Anfrage an eine andere Adresse gehen als vorgesehen. Die App gibt die Adresse der Shelf immer vollständig an und war davon nicht betroffen.
+- **`vue-i18n` 11.4.26.** Behebt weitere Meldungen zu Cross-Site-Scripting. Die App nutzt die betroffenen Stellen nicht (#157).
+- **`semver` und `js-yaml` aktualisiert.** Beide gehören zur Update-Prüfung und ließen sich mit präparierten Eingaben ausbremsen.
+- **Das Installationspaket enthält nur noch, was die App zum Laufen braucht.** Bisher landeten auch Dateien aus dem Projektordner darin.
+
+### Intern
+
+- **Build-Werkzeuge aktualisiert,** darunter `vite`, `tar`, `node-gyp`, `minimatch` und `cross-spawn`. Damit sind auch die in 1.2.6 offen gebliebenen Meldungen zu `electron-builder` erledigt.
+
+---
+
 ## [1.2.6] - 2026-11-06
 
 Sicherheitsrelease. Keine Funktionsänderungen.
